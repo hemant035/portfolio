@@ -1,0 +1,973 @@
+{
+  "cloudName": "hichbfhn",
+  "rootFolder": "hemant-portfolio",
+  "syncedAt": "2026-11-28T05:50:04.128Z",
+  "counts": {
+    "total": 63,
+    "profile": 1,
+    "caseStudy": 27,
+    "printCollateral": 19,
+    "freelancing": 15,
+    "documents": 1,
+    "other": 0
+  },
+  "assets": {
+    "profile": [
+      {
+        "publicId": "hemant-portfolio/profile/hemant-profile",
+        "assetFolder": "hemant-portfolio/profile",
+        "resourceType": "image",
+        "format": "png",
+        "width": 800,
+        "height": 800,
+        "bytes": 858292,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844961/hemant-portfolio/profile/hemant-profile.png",
+        "createdAt": "2026-11-28T05:49:21Z",
+        "displayName": "hemant-profile",
+        "tags": [
+          "profile"
+        ]
+      }
+    ],
+    "caseStudy": [
+      {
+        "publicId": "hemant-portfolio/case-study/slide-00",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1240,
+        "bytes": 519510,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844963/hemant-portfolio/case-study/slide-00.jpg",
+        "createdAt": "2026-11-28T05:49:23Z",
+        "displayName": "slide-00",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-01",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1240,
+        "bytes": 522467,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844963/hemant-portfolio/case-study/slide-01.jpg",
+        "createdAt": "2026-11-28T05:49:23Z",
+        "displayName": "slide-01",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-02",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1240,
+        "bytes": 462572,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844963/hemant-portfolio/case-study/slide-02.jpg",
+        "createdAt": "2026-11-28T05:49:23Z",
+        "displayName": "slide-02",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-03",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1240,
+        "bytes": 410372,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844963/hemant-portfolio/case-study/slide-03.jpg",
+        "createdAt": "2026-11-28T05:49:23Z",
+        "displayName": "slide-03",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-04",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1240,
+        "bytes": 552783,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-04.jpg",
+        "createdAt": "2026-11-28T05:49:24Z",
+        "displayName": "slide-04",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-05",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 415771,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-05.jpg",
+        "createdAt": "2026-11-28T05:49:24Z",
+        "displayName": "slide-05",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-06",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 418808,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-06.jpg",
+        "createdAt": "2026-11-28T05:49:24Z",
+        "displayName": "slide-06",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-07",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 431538,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-07.jpg",
+        "createdAt": "2026-11-28T05:49:24Z",
+        "displayName": "slide-07",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-08",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 528737,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-08.jpg",
+        "createdAt": "2026-11-28T05:49:24Z",
+        "displayName": "slide-08",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-09",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 513309,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-09.jpg",
+        "createdAt": "2026-11-28T05:49:24Z",
+        "displayName": "slide-09",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-10",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 458184,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844965/hemant-portfolio/case-study/slide-10.jpg",
+        "createdAt": "2026-11-28T05:49:25Z",
+        "displayName": "slide-10",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-11",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 563708,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844965/hemant-portfolio/case-study/slide-11.jpg",
+        "createdAt": "2026-11-28T05:49:25Z",
+        "displayName": "slide-11",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-12",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 520585,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844965/hemant-portfolio/case-study/slide-12.jpg",
+        "createdAt": "2026-11-28T05:49:25Z",
+        "displayName": "slide-12",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-13",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 482210,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844965/hemant-portfolio/case-study/slide-13.jpg",
+        "createdAt": "2026-11-28T05:49:25Z",
+        "displayName": "slide-13",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-14",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 637704,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844965/hemant-portfolio/case-study/slide-14.jpg",
+        "createdAt": "2026-11-28T05:49:25Z",
+        "displayName": "slide-14",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-15",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 423061,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844966/hemant-portfolio/case-study/slide-15.jpg",
+        "createdAt": "2026-11-28T05:49:26Z",
+        "displayName": "slide-15",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-16",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 597669,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844966/hemant-portfolio/case-study/slide-16.jpg",
+        "createdAt": "2026-11-28T05:49:26Z",
+        "displayName": "slide-16",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-17",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 569270,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844966/hemant-portfolio/case-study/slide-17.jpg",
+        "createdAt": "2026-11-28T05:49:26Z",
+        "displayName": "slide-17",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-18",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 560980,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844966/hemant-portfolio/case-study/slide-18.jpg",
+        "createdAt": "2026-11-28T05:49:26Z",
+        "displayName": "slide-18",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-19",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 562578,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844966/hemant-portfolio/case-study/slide-19.jpg",
+        "createdAt": "2026-11-28T05:49:26Z",
+        "displayName": "slide-19",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-20",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 659276,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844966/hemant-portfolio/case-study/slide-20.jpg",
+        "createdAt": "2026-11-28T05:49:26Z",
+        "displayName": "slide-20",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-21",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 573676,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844967/hemant-portfolio/case-study/slide-21.jpg",
+        "createdAt": "2026-11-28T05:49:27Z",
+        "displayName": "slide-21",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-22",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 416012,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844967/hemant-portfolio/case-study/slide-22.jpg",
+        "createdAt": "2026-11-28T05:49:27Z",
+        "displayName": "slide-22",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-23",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 388058,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844967/hemant-portfolio/case-study/slide-23.jpg",
+        "createdAt": "2026-11-28T05:49:27Z",
+        "displayName": "slide-23",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-24",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 443347,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844967/hemant-portfolio/case-study/slide-24.jpg",
+        "createdAt": "2026-11-28T05:49:27Z",
+        "displayName": "slide-24",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-25",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 679050,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844967/hemant-portfolio/case-study/slide-25.jpg",
+        "createdAt": "2026-11-28T05:49:27Z",
+        "displayName": "slide-25",
+        "tags": [
+          "case-study"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/case-study/slide-26",
+        "assetFolder": "hemant-portfolio/case-study",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1754,
+        "height": 1241,
+        "bytes": 490049,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844967/hemant-portfolio/case-study/slide-26.jpg",
+        "createdAt": "2026-11-28T05:49:27Z",
+        "displayName": "slide-26",
+        "tags": [
+          "case-study"
+        ]
+      }
+    ],
+    "printCollateral": [
+      {
+        "publicId": "hemant-portfolio/print-collateral/banner-1",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 9216,
+        "height": 4608,
+        "bytes": 3698216,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844978/hemant-portfolio/print-collateral/banner-1.jpg",
+        "createdAt": "2026-11-28T05:49:38Z",
+        "displayName": "banner-1",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/banner-2",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1536,
+        "height": 3200,
+        "bytes": 879085,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844968/hemant-portfolio/print-collateral/banner-2.jpg",
+        "createdAt": "2026-11-28T05:49:28Z",
+        "displayName": "banner-2",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/broucher-1",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2480,
+        "height": 3507,
+        "bytes": 7690461,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844986/hemant-portfolio/print-collateral/broucher-1.png",
+        "createdAt": "2026-11-28T05:49:46Z",
+        "displayName": "broucher-1",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/broucher-2",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2480,
+        "height": 3507,
+        "bytes": 5489829,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844985/hemant-portfolio/print-collateral/broucher-2.png",
+        "createdAt": "2026-11-28T05:49:45Z",
+        "displayName": "broucher-2",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/broucher-3",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2480,
+        "height": 3507,
+        "bytes": 3891220,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844971/hemant-portfolio/print-collateral/broucher-3.png",
+        "createdAt": "2026-11-28T05:49:31Z",
+        "displayName": "broucher-3",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/broucher-4",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2480,
+        "height": 3507,
+        "bytes": 7907438,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844986/hemant-portfolio/print-collateral/broucher-4.png",
+        "createdAt": "2026-11-28T05:49:46Z",
+        "displayName": "broucher-4",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/broucher-back",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2480,
+        "height": 3507,
+        "bytes": 1974969,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844985/hemant-portfolio/print-collateral/broucher-back.png",
+        "createdAt": "2026-11-28T05:49:45Z",
+        "displayName": "broucher-back",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/broucher-front",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2480,
+        "height": 3507,
+        "bytes": 7222245,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844990/hemant-portfolio/print-collateral/broucher-front.png",
+        "createdAt": "2026-11-28T05:49:50Z",
+        "displayName": "broucher-front",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/envelop-back",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2766,
+        "height": 1467,
+        "bytes": 214166,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844986/hemant-portfolio/print-collateral/envelop-back.png",
+        "createdAt": "2026-11-28T05:49:46Z",
+        "displayName": "envelop-back",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/envelop-front",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 2766,
+        "height": 1467,
+        "bytes": 240827,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844987/hemant-portfolio/print-collateral/envelop-front.png",
+        "createdAt": "2026-11-28T05:49:47Z",
+        "displayName": "envelop-front",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/flyer-back-01",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1181,
+        "height": 2554,
+        "bytes": 2648264,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844988/hemant-portfolio/print-collateral/flyer-back-01.png",
+        "createdAt": "2026-11-28T05:49:48Z",
+        "displayName": "flyer-back-01",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/flyer-back-02",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1181,
+        "height": 2554,
+        "bytes": 2032820,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844998/hemant-portfolio/print-collateral/flyer-back-02.png",
+        "createdAt": "2026-11-28T05:49:58Z",
+        "displayName": "flyer-back-02",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/flyer-back-03",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1146,
+        "height": 2554,
+        "bytes": 732542,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844988/hemant-portfolio/print-collateral/flyer-back-03.png",
+        "createdAt": "2026-11-28T05:49:48Z",
+        "displayName": "flyer-back-03",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/flyer-front-01",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1145,
+        "height": 2554,
+        "bytes": 2078970,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795845001/hemant-portfolio/print-collateral/flyer-front-01.png",
+        "createdAt": "2026-11-28T05:50:01Z",
+        "displayName": "flyer-front-01",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/flyer-front-02",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1181,
+        "height": 2554,
+        "bytes": 843964,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844991/hemant-portfolio/print-collateral/flyer-front-02.png",
+        "createdAt": "2026-11-28T05:49:51Z",
+        "displayName": "flyer-front-02",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/flyer-front-03",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1182,
+        "height": 2554,
+        "bytes": 843356,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844989/hemant-portfolio/print-collateral/flyer-front-03.jpg",
+        "createdAt": "2026-11-28T05:49:49Z",
+        "displayName": "flyer-front-03",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/letter-head-copy",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1654,
+        "height": 2338,
+        "bytes": 493158,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844990/hemant-portfolio/print-collateral/letter-head-copy.png",
+        "createdAt": "2026-11-28T05:49:50Z",
+        "displayName": "letter-head-copy",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/visiting-card-1",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1123,
+        "height": 672,
+        "bytes": 112131,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844991/hemant-portfolio/print-collateral/visiting-card-1.png",
+        "createdAt": "2026-11-28T05:49:51Z",
+        "displayName": "visiting-card-1",
+        "tags": [
+          "print-collateral"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/print-collateral/visiting-card-2",
+        "assetFolder": "hemant-portfolio/print-collateral",
+        "resourceType": "image",
+        "format": "png",
+        "width": 1123,
+        "height": 672,
+        "bytes": 93008,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844991/hemant-portfolio/print-collateral/visiting-card-2.png",
+        "createdAt": "2026-11-28T05:49:51Z",
+        "displayName": "visiting-card-2",
+        "tags": [
+          "print-collateral"
+        ]
+      }
+    ],
+    "freelancing": [
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3557",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 960,
+        "height": 554,
+        "bytes": 42830,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844960/hemant-portfolio/freelancing/img-3557.jpg",
+        "createdAt": "2026-11-28T05:49:20Z",
+        "displayName": "img-3557",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3558",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 251818,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844960/hemant-portfolio/freelancing/img-3558.jpg",
+        "createdAt": "2026-11-28T05:49:20Z",
+        "displayName": "img-3558",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3559",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 257253,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844960/hemant-portfolio/freelancing/img-3559.jpg",
+        "createdAt": "2026-11-28T05:49:20Z",
+        "displayName": "img-3559",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3560",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 217929,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844960/hemant-portfolio/freelancing/img-3560.jpg",
+        "createdAt": "2026-11-28T05:49:20Z",
+        "displayName": "img-3560",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3561",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 221923,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844961/hemant-portfolio/freelancing/img-3561.jpg",
+        "createdAt": "2026-11-28T05:49:21Z",
+        "displayName": "img-3561",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3562",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 960,
+        "height": 960,
+        "bytes": 163685,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844961/hemant-portfolio/freelancing/img-3562.jpg",
+        "createdAt": "2026-11-28T05:49:21Z",
+        "displayName": "img-3562",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3563",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 621429,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844961/hemant-portfolio/freelancing/img-3563.jpg",
+        "createdAt": "2026-11-28T05:49:21Z",
+        "displayName": "img-3563",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3564",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 498295,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844961/hemant-portfolio/freelancing/img-3564.jpg",
+        "createdAt": "2026-11-28T05:49:21Z",
+        "displayName": "img-3564",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3565",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 369120,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844962/hemant-portfolio/freelancing/img-3565.jpg",
+        "createdAt": "2026-11-28T05:49:22Z",
+        "displayName": "img-3565",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3566",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 373790,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844962/hemant-portfolio/freelancing/img-3566.jpg",
+        "createdAt": "2026-11-28T05:49:22Z",
+        "displayName": "img-3566",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3567",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 368542,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844962/hemant-portfolio/freelancing/img-3567.jpg",
+        "createdAt": "2026-11-28T05:49:22Z",
+        "displayName": "img-3567",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3568",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 370474,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844962/hemant-portfolio/freelancing/img-3568.jpg",
+        "createdAt": "2026-11-28T05:49:22Z",
+        "displayName": "img-3568",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3569",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 580649,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844962/hemant-portfolio/freelancing/img-3569.jpg",
+        "createdAt": "2026-11-28T05:49:22Z",
+        "displayName": "img-3569",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3570",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 529662,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844962/hemant-portfolio/freelancing/img-3570.jpg",
+        "createdAt": "2026-11-28T05:49:22Z",
+        "displayName": "img-3570",
+        "tags": [
+          "freelancing"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/freelancing/img-3571",
+        "assetFolder": "hemant-portfolio/freelancing",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 603733,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844963/hemant-portfolio/freelancing/img-3571.jpg",
+        "createdAt": "2026-11-28T05:49:23Z",
+        "displayName": "img-3571",
+        "tags": [
+          "freelancing"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "publicId": "hemant-portfolio/documents/majorwork.pdf",
+        "assetFolder": "hemant-portfolio/documents",
+        "resourceType": "raw",
+        "format": "pdf",
+        "width": null,
+        "height": null,
+        "bytes": 5413065,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/raw/upload/v1795844983/hemant-portfolio/documents/majorwork.pdf",
+        "createdAt": "2026-11-28T05:49:43Z",
+        "displayName": "majorwork.pdf",
+        "tags": [
+          "case-study",
+          "document"
+        ]
+      }
+    ],
+    "other": []
+  }
+}
