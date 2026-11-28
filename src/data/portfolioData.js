@@ -280,7 +280,7 @@ const resolvedProjects = [
 
 const profileAsset = (assets.profile || [])[0];
 const profileImageUrl = profileAsset
-  ? getCloudinaryImageUrl(profileAsset, { width: 800, height: 800, crop: 'fill', gravity: 'face' })
+  ? getCloudinaryImageUrl(profileAsset, { width: 800, crop: 'limit' })
   : '/assets/img/profile.png';
 
 /**
