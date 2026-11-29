@@ -679,16 +679,7 @@ img {
 
 /*=============== ABOUT ===============*/
 .about__container {
-  row-gap: 2.5rem;
-}
-
-.about__img {
-  width: 220px;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  object-position: center 20%;
-  border-radius: 1.5rem;
-  justify-self: center;
+  max-width: 720px;
 }
 
 .about__data {
@@ -1834,33 +1825,21 @@ img {
     font-size: 2rem;
   }
 
-  .about__container {
-    grid-template-columns: repeat(2, 1fr);
-    align-items: center;
-    column-gap: 4rem;
-  }
-
-  .about__img {
-    width: 350px;
-  }
-
-  .about__data {
-    text-align: initial;
-  }
-
   .about__info {
-    justify-content: initial;
-    gap: 2rem;
+    grid-template-columns: repeat(3, 200px);
+    justify-content: center;
+    gap: 1.5rem;
   }
 
   .about__box {
     text-align: center;
-    padding: 1rem 1.25rem;
+    padding: 1.25rem 1.25rem;
   }
 
   .about__description {
-    padding: 0 4rem 0 0;
-    margin: 0 0 2.5rem 0;
+    padding: 0 2rem;
+    max-width: 640px;
+    margin: 0 auto 2.5rem auto;
   }
 
   .skills__container {

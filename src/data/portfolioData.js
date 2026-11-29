@@ -347,8 +347,6 @@ export const portfolioData = {
   about: {
     subtitle: 'My Intro',
     title: 'About Me',
-    image: profileImageUrl,
-    imageAlt: 'Hemant Adhikari',
     stats: [
       {
         icon: 'bx bx-award',

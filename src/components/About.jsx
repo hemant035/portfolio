@@ -4,17 +4,8 @@ export function About({ data }) {
       <span className="section__subtitle">{data.subtitle}</span>
       <h2 className="section__title">{data.title}</h2>
 
-      <div className="about__container container grid">
-        <img
-          src={data.image}
-          alt={data.imageAlt}
-          width={800}
-          height={800}
-          className="about__img reveal reveal--left"
-          loading="lazy"
-        />
-
-        <div className="about__data reveal reveal--right">
+      <div className="about__container container">
+        <div className="about__data reveal">
           <div className="about__info">
             {data.stats.map((stat) => (
               <div className="about__box" key={stat.title}>
