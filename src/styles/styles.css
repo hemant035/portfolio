@@ -708,14 +708,18 @@ img {
 
 .about__title {
   font-size: var(--small-font-size);
+  margin-bottom: 0.25rem;
 }
 
 .about__subtitle {
-  font-size: var(--tiny-font-size);
+  font-size: var(--smaller-font-size);
+  display: block;
+  line-height: 1.35;
 }
 
 .about__description {
   margin-bottom: 2rem;
+  line-height: 1.65;
 }
 
 /*=============== SKILLS ===============*/

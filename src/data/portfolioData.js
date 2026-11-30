@@ -345,27 +345,27 @@ export const portfolioData = {
   },
 
   about: {
-    subtitle: 'My Intro',
+    subtitle: 'My Introduction',
     title: 'About Me',
     stats: [
       {
         icon: 'bx bx-award',
         title: 'Experience',
-        subtitle: 'Marketing & Design Lead',
+        subtitle: '3+ Years',
       },
       {
         icon: 'bx bx-briefcase-alt',
         title: 'Deliverables',
-        subtitle: '60+ Brand & Print Assets',
+        subtitle: '60+ Design Assets',
       },
       {
-        icon: 'bx bx-support',
-        title: 'Availability',
-        subtitle: 'Freelance & Full-Time',
+        icon: 'bx bxs-graduation',
+        title: 'Education',
+        subtitle: "Bachelor's Degree",
       },
     ],
     description:
-      'Graphic Designer and Marketing Strategist crafting cohesive brand identities, print collateral, and high-converting social media campaigns. From logo sketches and multi-page brochures to outdoor banners and digital ads, I build visual systems that communicate clearly across every medium.',
+      "I am a Graphic Designer with over three years of experience in brand identity, visual communication, digital marketing and print design. With a Bachelor's degree in Animation, VFX & Gaming, I combine creative thinking and technical expertise to deliver purposeful visual solutions.",
     ctaLabel: 'Contact Me',
   },
 
