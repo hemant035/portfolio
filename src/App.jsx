@@ -7,8 +7,10 @@ import { Header } from './components/Header';
 import { Home } from './components/Home';
 import { About } from './components/About';
 import { Skills } from './components/Skills';
+import { Tools } from './components/Tools';
 import { Services } from './components/Services';
 import { Work } from './components/Work';
+import { Companies } from './components/Companies';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { PdfViewerModal } from './components/PdfViewerModal';
@@ -56,8 +58,10 @@ export function App() {
         <Home data={portfolioData.home} onOpenPdf={openPdfViewer} />
         <About data={portfolioData.about} />
         <Skills data={portfolioData.skills} />
+        <Tools data={portfolioData.tools} />
         <Services data={portfolioData.services} />
         <Work data={portfolioData.work} onOpenPdf={openPdfViewer} />
+        <Companies data={portfolioData.companies} />
         <Contact data={portfolioData.contact} />
       </main>
 

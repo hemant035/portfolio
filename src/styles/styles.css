@@ -775,6 +775,59 @@ img {
   font-size: var(--small-font-size);
 }
 
+/*=============== TOOLS ===============*/
+.tools__container {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.tools__card {
+  background-color: var(--container-color);
+  padding: 1.5rem 1rem;
+  border-radius: 1.25rem;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tools__card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.tools__badge {
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 0.85rem;
+  background-color: var(--tool-bg);
+  color: var(--tool-fg);
+  border: 2px solid var(--tool-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: var(--font-semibold);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.9rem;
+  user-select: none;
+}
+
+.tools__name {
+  font-size: var(--normal-font-size);
+  font-weight: var(--font-medium);
+  margin-bottom: 0.2rem;
+}
+
+.tools__category {
+  font-size: var(--smaller-font-size);
+  color: var(--text-color-light);
+}
+
 /*=============== SERVICES ===============*/
 .services__container {
   grid-template-columns: repeat(2, 1fr);
@@ -1552,6 +1605,92 @@ img {
   color: var(--on-accent-color);
 }
 
+/*=============== COMPANIES ===============*/
+.companies__container {
+  gap: 1.5rem;
+  padding-top: 1rem;
+  justify-content: center;
+}
+
+.companies__card {
+  background-color: var(--container-color);
+  border-radius: 1.25rem;
+  padding: 1.15rem;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .companies__card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.companies__logo-box {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  padding: 0.65rem;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.companies__logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.companies__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.companies__name {
+  font-size: var(--normal-font-size);
+  font-weight: var(--font-semibold);
+  margin-bottom: 0.35rem;
+  line-height: 1.35;
+}
+
+.companies__role {
+  font-size: var(--smaller-font-size);
+  color: var(--text-color);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.companies__link {
+  margin-top: auto;
+  width: max-content;
+  display: inline-flex;
+  align-items: center;
+  column-gap: 0.35rem;
+  font-size: var(--small-font-size);
+  font-weight: var(--font-medium);
+  color: var(--first-color);
+}
+
+.companies__social-icon {
+  font-size: 1.15rem;
+}
+
+.companies__arrow {
+  font-size: 1.1rem;
+  transition: transform 0.3s ease;
+}
+
+.companies__link:hover .companies__arrow {
+  transform: translateX(0.25rem);
+}
+
 /*=============== CONTACT ===============*/
 .contact__container {
   padding-bottom: 3rem;
@@ -1764,6 +1903,11 @@ img {
     column-gap: 5.5rem;
   }
 
+  .tools__container {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
   .services__container {
     grid-template-columns: repeat(3, 177px);
     justify-content: center;
@@ -1784,6 +1928,11 @@ img {
 
   .work__modal-content {
     padding: 2.25rem 2rem 1.75rem;
+  }
+
+  .companies__container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
   }
 
   .contact__info {
@@ -1859,6 +2008,16 @@ img {
     margin-bottom: 3.5rem;
   }
 
+  .tools__container {
+    grid-template-columns: repeat(4, 215px);
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .tools__card {
+    padding: 1.75rem 1.25rem;
+  }
+
   .services__container {
     grid-template-columns: repeat(3, 300px);
     column-gap: 2rem;
@@ -1879,6 +2038,11 @@ img {
 
   .work__title {
     margin-bottom: 0.5rem;
+  }
+
+  .companies__container {
+    grid-template-columns: repeat(3, 290px);
+    gap: 2rem;
   }
 
   .contact__info {

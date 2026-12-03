@@ -1,12 +1,12 @@
 {
   "cloudName": "hichbfhn",
   "rootFolder": "hemant-portfolio",
-  "syncedAt": "2026-11-28T05:50:04.128Z",
+  "syncedAt": "2026-12-03T10:05:51.800Z",
   "counts": {
-    "total": 63,
+    "total": 62,
     "profile": 1,
     "caseStudy": 27,
-    "printCollateral": 19,
+    "printCollateral": 18,
     "freelancing": 15,
     "documents": 1,
     "other": 0
@@ -156,10 +156,10 @@
         "resourceType": "image",
         "format": "jpg",
         "width": 1754,
-        "height": 1241,
-        "bytes": 528737,
-        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-08.jpg",
-        "createdAt": "2026-11-28T05:49:24Z",
+        "height": 1239,
+        "bytes": 494181,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1796292347/hemant-portfolio/case-study/slide-08.jpg",
+        "createdAt": "2026-12-03T10:05:47Z",
         "displayName": "slide-08",
         "tags": [
           "case-study"
@@ -171,10 +171,10 @@
         "resourceType": "image",
         "format": "jpg",
         "width": 1754,
-        "height": 1241,
-        "bytes": 513309,
-        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844964/hemant-portfolio/case-study/slide-09.jpg",
-        "createdAt": "2026-11-28T05:49:24Z",
+        "height": 1239,
+        "bytes": 528584,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1796292348/hemant-portfolio/case-study/slide-09.jpg",
+        "createdAt": "2026-12-03T10:05:48Z",
         "displayName": "slide-09",
         "tags": [
           "case-study"
@@ -678,21 +678,6 @@
         ]
       },
       {
-        "publicId": "hemant-portfolio/print-collateral/letter-head-copy",
-        "assetFolder": "hemant-portfolio/print-collateral",
-        "resourceType": "image",
-        "format": "png",
-        "width": 1654,
-        "height": 2338,
-        "bytes": 493158,
-        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1795844990/hemant-portfolio/print-collateral/letter-head-copy.png",
-        "createdAt": "2026-11-28T05:49:50Z",
-        "displayName": "letter-head-copy",
-        "tags": [
-          "print-collateral"
-        ]
-      },
-      {
         "publicId": "hemant-portfolio/print-collateral/visiting-card-1",
         "assetFolder": "hemant-portfolio/print-collateral",
         "resourceType": "image",
@@ -952,16 +937,16 @@
     ],
     "documents": [
       {
-        "publicId": "hemant-portfolio/documents/majorwork.pdf",
+        "publicId": "hemant-portfolio/documents/hemant-case-study.pdf",
         "assetFolder": "hemant-portfolio/documents",
         "resourceType": "raw",
         "format": "pdf",
         "width": null,
         "height": null,
-        "bytes": 5413065,
-        "secureUrl": "https://res.cloudinary.com/hichbfhn/raw/upload/v1795844983/hemant-portfolio/documents/majorwork.pdf",
-        "createdAt": "2026-11-28T05:49:43Z",
-        "displayName": "majorwork.pdf",
+        "bytes": 5302379,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/raw/upload/v1796292343/hemant-portfolio/documents/hemant-case-study.pdf",
+        "createdAt": "2026-12-03T10:05:43Z",
+        "displayName": "hemant-case-study.pdf",
         "tags": [
           "case-study",
           "document"

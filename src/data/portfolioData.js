@@ -45,6 +45,9 @@ function pickSlides(specs) {
   return slides;
 }
 
+const caseStudyPdfAsset = (assets.documents || [])[0];
+const caseStudyPdfUrl = caseStudyPdfAsset?.secureUrl || '';
+
 // Build curated projects from Cloudinary assets
 const curatedProjects = [
   {
@@ -55,7 +58,7 @@ const curatedProjects = [
     summary:
       'Complete 27-slide brand identity, stationery, print collateral, merchandise, and social media case study for Safal International Education Consultancy (Kathmandu).',
     coverId: 'hemant-portfolio/case-study/slide-00',
-    pdfUrl: '/assets/pdf/Hemant-Case-Study.pdf',
+    pdfUrl: caseStudyPdfUrl,
     pdfDownloadName: 'Hemant-Adhikari-Safal-Case-Study.pdf',
     slides: (assets.caseStudy || []).map((asset, idx) =>
       toSlide(asset, `Safal International Case Study — Slide ${idx + 1}`)
@@ -153,11 +156,11 @@ const curatedProjects = [
       { id: 'hemant-portfolio/case-study/slide-13', caption: 'Two-Sided Business Cards Mockup' },
       { id: 'hemant-portfolio/case-study/slide-11', caption: 'Corporate Envelope Mockup' },
       { id: 'hemant-portfolio/case-study/slide-09', caption: 'A4 Letterhead Mockup' },
+      { id: 'hemant-portfolio/case-study/slide-08', caption: 'A4 Letterhead Concept' },
       { id: 'hemant-portfolio/print-collateral/visiting-card-1', caption: 'Visiting Card — Front' },
       { id: 'hemant-portfolio/print-collateral/visiting-card-2', caption: 'Visiting Card — Reverse' },
       { id: 'hemant-portfolio/print-collateral/envelop-front', caption: 'Envelope — Front' },
       { id: 'hemant-portfolio/print-collateral/envelop-back', caption: 'Envelope — Reverse' },
-      { id: 'hemant-portfolio/print-collateral/letter-head-copy', caption: 'Corporate Letterhead Print' },
     ]),
   },
   {
@@ -321,7 +324,7 @@ export const portfolioData = {
     name: 'Hemant Adhikari',
     role: 'Graphic Designer & Brand Strategist',
     cvLabel: 'Case Study PDF',
-    cvUrl: '/assets/pdf/Hemant-Case-Study.pdf',
+    cvUrl: caseStudyPdfUrl,
     cvDownloadName: 'Hemant-Adhikari-Case-Study.pdf',
     profileImage: profileImageUrl,
     profileImageAlt: 'Portrait of Hemant Adhikari',
@@ -406,6 +409,77 @@ export const portfolioData = {
     ],
   },
 
+  tools: {
+    subtitle: 'My Toolkit',
+    title: 'Tools I Use',
+    items: [
+      {
+        name: 'Adobe Photoshop',
+        badge: 'Ps',
+        category: 'Photo & Retouching',
+        bg: '#001E36',
+        fg: '#31A8FF',
+        border: '#31A8FF',
+      },
+      {
+        name: 'Adobe Illustrator',
+        badge: 'Ai',
+        category: 'Vector & Branding',
+        bg: '#330000',
+        fg: '#FF9A00',
+        border: '#FF9A00',
+      },
+      {
+        name: 'Adobe InDesign',
+        badge: 'Id',
+        category: 'Print & Editorial',
+        bg: '#49021F',
+        fg: '#FF3366',
+        border: '#FF3366',
+      },
+      {
+        name: 'Canva',
+        badge: 'Cv',
+        category: 'Social Creatives',
+        bg: '#0B2B3C',
+        fg: '#00C4CC',
+        border: '#00C4CC',
+      },
+      {
+        name: 'Adobe Premiere Pro',
+        badge: 'Pr',
+        category: 'Video Editing',
+        bg: '#00005B',
+        fg: '#9999FF',
+        border: '#9999FF',
+      },
+      {
+        name: 'Adobe After Effects',
+        badge: 'Ae',
+        category: 'Motion & VFX',
+        bg: '#00005B',
+        fg: '#9999FF',
+        border: '#9999FF',
+      },
+      {
+        name: 'Autodesk 3ds Max',
+        badge: '3ds',
+        category: '3D Modeling',
+        bg: '#072536',
+        fg: '#0696D7',
+        border: '#0696D7',
+      },
+      {
+        name: 'Autodesk Maya',
+        badge: 'Ma',
+        category: '3D Animation & VFX',
+        bg: '#082730',
+        fg: '#37A5CC',
+        border: '#37A5CC',
+      },
+    ],
+  },
+
   services: {
     subtitle: 'My Services',
     title: 'What I Offer',
@@ -465,6 +539,43 @@ export const portfolioData = {
       { id: 'freelancing', label: 'Freelancing' },
     ],
     projects: resolvedProjects,
+  },
+
+  companies: {
+    subtitle: 'Brands & Clients',
+    title: 'Companies Worked With',
+    items: [
+      {
+        id: 'safal-international',
+        name: 'Safal International Education Consultancy',
+        role: 'Brand Identity, Stationery, Print Collateral & Social Campaigns',
+        logoUrl: getCloudinaryImageUrl(
+          getAsset('hemant-portfolio/case-study/slide-06'),
+          { width: 640 }
+        ),
+        facebookUrl: 'https://www.facebook.com/share/1CQTunDE9C/?mibextid=wwXIfr',
+      },
+      {
+        id: 'great-hall',
+        name: 'Great Hall Educational Consultancy',
+        role: 'Social Media Creatives, Intake Posters & Regional Campaigns',
+        logoUrl: getCloudinaryImageUrl(
+          getAsset('hemant-portfolio/freelancing/img-3558'),
+          { width: 640 }
+        ),
+        facebookUrl: 'https://www.facebook.com/share/1EpEZTmDBV/?mibextid=wwXIfr',
+      },
+      {
+        id: 'crown-commercial',
+        name: 'Crown Commercial',
+        role: 'Brand Logo Identity & Visual Direction',
+        logoUrl: getCloudinaryImageUrl(
+          getAsset('hemant-portfolio/freelancing/img-3557'),
+          { width: 640 }
+        ),
+        facebookUrl: 'https://www.facebook.com/share/1BbSWAfD5F/?mibextid=wwXIfr',
+      },
+    ],
   },
 
   contact: {
