@@ -222,6 +222,32 @@ const curatedProjects = [
       { id: 'hemant-portfolio/case-study/slide-26', caption: 'Study in UK — Social Ad Pair' },
     ]),
   },
+  {
+    id: 'hemant-fx-reel',
+    title: 'Hemant FX Portfolio — Special Effects II',
+    type: 'video',
+    category: 'video',
+    categoryLabel: 'Video & VFX',
+    summary:
+      'Visual effects and special effects showreel showcasing compositing, motion graphics, and 3D/VFX sequences crafted in After Effects, Premiere Pro, 3ds Max, and Maya.',
+    youtubeId: 'pXitUoLc9tk',
+    videoUrl: 'https://www.youtube.com/watch?v=pXitUoLc9tk',
+    image: 'https://i.ytimg.com/vi/pXitUoLc9tk/maxresdefault.jpg',
+    slides: [],
+  },
+  {
+    id: 'samaya-ra-umer-video',
+    title: 'Samaya ra Umer — Music Video',
+    type: 'video',
+    category: 'video',
+    categoryLabel: 'Video & VFX',
+    summary:
+      'Music video production work for "Samaya ra Umer" (Bhishma Joshi | Rista Basnet | Subin Century | Samikshya Dahal), published on ART GHAR.',
+    youtubeId: '9ik9froFIHs',
+    videoUrl: 'https://www.youtube.com/watch?v=9ik9froFIHs',
+    image: 'https://i.ytimg.com/vi/9ik9froFIHs/maxresdefault.jpg',
+    slides: [],
+  },
 ];
 
 // Track curated IDs (plus known duplicate freelance exports) so newly added Cloudinary images auto-appear
@@ -268,8 +294,9 @@ const autoDiscoveredProjects = [
 
 const resolvedProjects = [
   ...curatedProjects
-    .filter((p) => p.slides.length > 0)
+    .filter((p) => p.type === 'video' || p.slides.length > 0)
     .map((p) => {
+      if (p.type === 'video') return p;
       const coverAsset = getAsset(p.coverId);
       return {
         ...p,
@@ -537,6 +564,7 @@ export const portfolioData = {
       { id: 'case-study', label: 'Case Study' },
       { id: 'print-collateral', label: 'Print' },
       { id: 'freelancing', label: 'Freelancing' },
+      { id: 'video', label: 'Video & VFX' },
     ],
     projects: resolvedProjects,
   },

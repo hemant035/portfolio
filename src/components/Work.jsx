@@ -218,6 +218,7 @@ export function Work({ data, onOpenPdf }) {
     };
   }, [closeDialog]);
 
+  const isVideoProject = selectedProject?.type === 'video';
   const currentSlide = selectedProject?.slides?.[slideIndex] || null;
   const totalSlides = selectedProject?.slides?.length || 0;
 
@@ -244,36 +245,49 @@ export function Work({ data, onOpenPdf }) {
       </div>
 
       <div className="work__container container grid">
-        {filteredProjects.map((project) => (
-          <article className="work__card" key={project.id}>
-            <button
-              type="button"
-              className="work__thumb-trigger"
-              onClick={() => openProject(project)}
-              aria-label={`View ${project.title}`}
-            >
-              <img
-                src={project.image}
-                alt={project.title}
-                className="work__img"
-                loading="lazy"
-              />
-              {project.slides.length > 1 && (
-                <span className="work__badge">{project.slides.length} visuals</span>
-              )}
-            </button>
+        {filteredProjects.map((project) => {
+          const isVideo = project.type === 'video';
+          return (
+            <article className="work__card" key={project.id}>
+              <button
+                type="button"
+                className="work__thumb-trigger"
+                onClick={() => openProject(project)}
+                aria-label={isVideo ? `Watch ${project.title}` : `View ${project.title}`}
+              >
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="work__img"
+                  loading="lazy"
+                />
+                {isVideo && (
+                  <span className="work__play-overlay" aria-hidden="true">
+                    <i className="bx bx-play" />
+                  </span>
+                )}
+                {isVideo ? (
+                  <span className="work__badge">Video</span>
+                ) : (
+                  project.slides.length > 1 && (
+                    <span className="work__badge">{project.slides.length} visuals</span>
+                  )
+                )}
+              </button>
 
-            <h3 className="work__title">{project.title}</h3>
+              <h3 className="work__title">{project.title}</h3>
 
-            <button
-              type="button"
-              className="work__button"
-              onClick={() => openProject(project)}
-            >
-              View Gallery <i className="bx bx-right-arrow work__icon" aria-hidden="true" />
-            </button>
-          </article>
-        ))}
+              <button
+                type="button"
+                className="work__button"
+                onClick={() => openProject(project)}
+              >
+                {isVideo ? 'Watch Video' : 'View Gallery'}{' '}
+                <i className="bx bx-right-arrow work__icon" aria-hidden="true" />
+              </button>
+            </article>
+          );
+        })}
       </div>
 
       <dialog
@@ -282,13 +296,13 @@ export function Work({ data, onOpenPdf }) {
         {...{ closedby: 'any' }}
         aria-labelledby={titleId}
       >
-        {selectedProject && currentSlide && (
+        {selectedProject && (isVideoProject || currentSlide) && (
           <div className="work__modal-content">
             <button
               type="button"
               className="services__modal-close"
               onClick={closeDialog}
-              aria-label="Close project gallery"
+              aria-label={isVideoProject ? 'Close video player' : 'Close project gallery'}
               autoFocus
             >
               <i className="bx bx-x" aria-hidden="true" />
@@ -304,105 +318,137 @@ export function Work({ data, onOpenPdf }) {
               )}
             </div>
 
-            <div className="work__stage">
-              {totalSlides > 1 && (
-                <button
-                  type="button"
-                  className="work__stage-nav work__stage-nav--prev"
-                  onClick={goToPrevSlide}
-                  aria-label="Previous image"
-                >
-                  <i className="bx bx-chevron-left" aria-hidden="true" />
-                </button>
-              )}
-
-              <figure className="work__stage-figure">
-                <div className="work__stage-viewport">
-                  {!loadedIds.has(currentSlide.id) && (
-                    <div className="work__stage-loader" aria-hidden="true">
-                      <span className="work__spinner" />
-                    </div>
+            {isVideoProject ? (
+              <>
+                <div className="work__video-wrap">
+                  {isOpen && (
+                    <iframe
+                      src={`https://www.youtube-nocookie.com/embed/${selectedProject.youtubeId}?autoplay=1&rel=0`}
+                      title={selectedProject.title}
+                      className="work__video-frame"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                      allowFullScreen
+                    />
                   )}
-                  {selectedProject.slides.map((slide, index) => {
-                    const isActiveSlide = index === slideIndex;
-                    const isReady = loadedIds.has(slide.id);
-                    return (
-                      <img
-                        key={slide.id}
-                        src={slide.imageUrl}
-                        alt={slide.caption}
-                        width={slide.width}
-                        height={slide.height}
-                        decoding="async"
-                        fetchPriority={index === 0 ? undefined : 'low'}
-                        aria-hidden={!isActiveSlide}
-                        onLoad={() => markSlideLoaded(slide.id)}
-                        onError={() => markSlideLoaded(slide.id)}
-                        className={`work__stage-img${isActiveSlide && isReady ? ' is-visible' : ''}`}
-                      />
-                    );
-                  })}
                 </div>
-                <figcaption className="work__stage-caption">
-                  <span>{currentSlide.caption}</span>
+
+                {selectedProject.videoUrl && (
+                  <div className="work__modal-actions">
+                    <a
+                      href={selectedProject.videoUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="button"
+                    >
+                      Watch on YouTube
+                    </a>
+                  </div>
+                )}
+              </>
+            ) : (
+              <>
+                <div className="work__stage">
                   {totalSlides > 1 && (
-                    <span className="work__stage-counter">
-                      {slideIndex + 1} / {totalSlides}
-                    </span>
+                    <button
+                      type="button"
+                      className="work__stage-nav work__stage-nav--prev"
+                      onClick={goToPrevSlide}
+                      aria-label="Previous image"
+                    >
+                      <i className="bx bx-chevron-left" aria-hidden="true" />
+                    </button>
                   )}
-                </figcaption>
-              </figure>
 
-              {totalSlides > 1 && (
-                <button
-                  type="button"
-                  className="work__stage-nav work__stage-nav--next"
-                  onClick={goToNextSlide}
-                  aria-label="Next image"
-                >
-                  <i className="bx bx-chevron-right" aria-hidden="true" />
-                </button>
-              )}
-            </div>
+                  <figure className="work__stage-figure">
+                    <div className="work__stage-viewport">
+                      {!loadedIds.has(currentSlide.id) && (
+                        <div className="work__stage-loader" aria-hidden="true">
+                          <span className="work__spinner" />
+                        </div>
+                      )}
+                      {selectedProject.slides.map((slide, index) => {
+                        const isActiveSlide = index === slideIndex;
+                        const isReady = loadedIds.has(slide.id);
+                        return (
+                          <img
+                            key={slide.id}
+                            src={slide.imageUrl}
+                            alt={slide.caption}
+                            width={slide.width}
+                            height={slide.height}
+                            decoding="async"
+                            fetchPriority={index === 0 ? undefined : 'low'}
+                            aria-hidden={!isActiveSlide}
+                            onLoad={() => markSlideLoaded(slide.id)}
+                            onError={() => markSlideLoaded(slide.id)}
+                            className={`work__stage-img${isActiveSlide && isReady ? ' is-visible' : ''}`}
+                          />
+                        );
+                      })}
+                    </div>
+                    <figcaption className="work__stage-caption">
+                      <span>{currentSlide.caption}</span>
+                      {totalSlides > 1 && (
+                        <span className="work__stage-counter">
+                          {slideIndex + 1} / {totalSlides}
+                        </span>
+                      )}
+                    </figcaption>
+                  </figure>
 
-            {totalSlides > 1 && (
-              <div
-                ref={thumbsRef}
-                className="work__thumbs"
-                role="group"
-                aria-label="Select slide"
-              >
-                {selectedProject.slides.map((slide, index) => (
-                  <button
-                    key={slide.id}
-                    ref={(el) => {
-                      thumbBtnRefs.current[index] = el;
-                    }}
-                    type="button"
-                    className={`work__thumb-btn${index === slideIndex ? ' is-active' : ''}`}
-                    onClick={() => setSlideIndex(index)}
-                    aria-label={`View slide ${index + 1}: ${slide.caption}`}
-                    aria-current={index === slideIndex ? 'true' : undefined}
+                  {totalSlides > 1 && (
+                    <button
+                      type="button"
+                      className="work__stage-nav work__stage-nav--next"
+                      onClick={goToNextSlide}
+                      aria-label="Next image"
+                    >
+                      <i className="bx bx-chevron-right" aria-hidden="true" />
+                    </button>
+                  )}
+                </div>
+
+                {totalSlides > 1 && (
+                  <div
+                    ref={thumbsRef}
+                    className="work__thumbs"
+                    role="group"
+                    aria-label="Select slide"
                   >
-                    <img src={slide.thumbUrl} alt="" decoding="async" />
-                  </button>
-                ))}
-              </div>
-            )}
+                    {selectedProject.slides.map((slide, index) => (
+                      <button
+                        key={slide.id}
+                        ref={(el) => {
+                          thumbBtnRefs.current[index] = el;
+                        }}
+                        type="button"
+                        className={`work__thumb-btn${index === slideIndex ? ' is-active' : ''}`}
+                        onClick={() => setSlideIndex(index)}
+                        aria-label={`View slide ${index + 1}: ${slide.caption}`}
+                        aria-current={index === slideIndex ? 'true' : undefined}
+                      >
+                        <img src={slide.thumbUrl} alt="" decoding="async" />
+                      </button>
+                    ))}
+                  </div>
+                )}
 
-            {selectedProject.pdfUrl && onOpenPdf && (
-              <div className="work__modal-actions">
-                <button
-                  type="button"
-                  className="button"
-                  onClick={async () => {
-                    await closeDialog();
-                    onOpenPdf();
-                  }}
-                >
-                  Read Full Case Study PDF
-                </button>
-              </div>
+                {selectedProject.pdfUrl && onOpenPdf && (
+                  <div className="work__modal-actions">
+                    <button
+                      type="button"
+                      className="button"
+                      onClick={async () => {
+                        await closeDialog();
+                        onOpenPdf();
+                      }}
+                    >
+                      Read Full Case Study PDF
+                    </button>
+                  </div>
+                )}
+              </>
             )}
           </div>
         )}
