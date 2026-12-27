@@ -84,6 +84,7 @@ export async function pullFromCloudinary() {
     caseStudy: [],
     printCollateral: [],
     freelancing: [],
+    gautamEducation: [],
     documents: [],
     other: [],
   };
@@ -97,6 +98,7 @@ export async function pullFromCloudinary() {
     else if (folder === 'case-study') byCategory.caseStudy.push(asset);
     else if (folder === 'print-collateral') byCategory.printCollateral.push(asset);
     else if (folder === 'freelancing') byCategory.freelancing.push(asset);
+    else if (folder === 'gautam-education') byCategory.gautamEducation.push(asset);
     else if (folder === 'documents') byCategory.documents.push(asset);
     else byCategory.other.push(asset);
   }
@@ -119,6 +121,7 @@ export async function pullFromCloudinary() {
       caseStudy: byCategory.caseStudy.length,
       printCollateral: byCategory.printCollateral.length,
       freelancing: byCategory.freelancing.length,
+      gautamEducation: byCategory.gautamEducation.length,
       documents: byCategory.documents.length,
       other: byCategory.other.length,
     },

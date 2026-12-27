@@ -434,20 +434,32 @@ export function Work({ data, onOpenPdf }) {
                   </div>
                 )}
 
-                {selectedProject.pdfUrl && onOpenPdf && (
+                {(selectedProject.pdfUrl && onOpenPdf) || selectedProject.externalUrl ? (
                   <div className="work__modal-actions">
-                    <button
-                      type="button"
-                      className="button"
-                      onClick={async () => {
-                        await closeDialog();
-                        onOpenPdf();
-                      }}
-                    >
-                      Read Full Case Study PDF
-                    </button>
+                    {selectedProject.pdfUrl && onOpenPdf && (
+                      <button
+                        type="button"
+                        className="button"
+                        onClick={async () => {
+                          await closeDialog();
+                          onOpenPdf();
+                        }}
+                      >
+                        Read Full Case Study PDF
+                      </button>
+                    )}
+                    {selectedProject.externalUrl && (
+                      <a
+                        href={selectedProject.externalUrl}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="button"
+                      >
+                        {selectedProject.externalLabel || 'View Live Page'}
+                      </a>
+                    )}
                   </div>
-                )}
+                ) : null}
               </>
             )}
           </div>

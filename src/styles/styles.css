@@ -1973,8 +1973,8 @@ img {
   }
 
   .companies__container {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
   }
 
   .contact__info {
@@ -2083,7 +2083,7 @@ img {
   }
 
   .companies__container {
-    grid-template-columns: repeat(3, 290px);
+    grid-template-columns: repeat(2, 420px);
     gap: 2rem;
   }
 

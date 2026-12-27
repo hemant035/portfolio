@@ -7,6 +7,7 @@ const allAssets = [
   ...(assets.caseStudy || []),
   ...(assets.printCollateral || []),
   ...(assets.freelancing || []),
+  ...(assets.gautamEducation || []),
   ...(assets.other || []),
 ];
 
@@ -174,6 +175,20 @@ const curatedProjects = [
     slides: pickSlides([
       { id: 'hemant-portfolio/freelancing/img-3557', caption: 'Crown Commercial — Primary Logo' },
     ]),
+  },
+  {
+    id: 'gautam-education-campaigns',
+    title: 'Gautam Education — Social & Visa Campaigns',
+    category: 'freelancing',
+    categoryLabel: 'Freelancing',
+    summary:
+      '25-piece visual campaign collection for Gautam Education & Visa Services (Bagbazar, Kathmandu), spanning UK, Japan, and Canada study-abroad promotions, IELTS/PTE offers, visa grant celebrations, and festive Nepali greetings.',
+    coverId: 'hemant-portfolio/gautam-education/img-4159',
+    externalUrl: 'https://www.facebook.com/gautameducation',
+    externalLabel: 'Visit Gautam Education on Facebook',
+    slides: (assets.gautamEducation || []).map((asset, idx) =>
+      toSlide(asset, `Gautam Education Campaign — Visual ${idx + 1}`)
+    ),
   },
   {
     id: 'great-hall-campaigns',
@@ -386,7 +401,7 @@ export const portfolioData = {
       {
         icon: 'bx bx-briefcase-alt',
         title: 'Deliverables',
-        subtitle: '60+ Design Assets',
+        subtitle: '85+ Design Assets',
       },
       {
         icon: 'bx bxs-graduation',
@@ -582,6 +597,16 @@ export const portfolioData = {
           { width: 640 }
         ),
         facebookUrl: 'https://www.facebook.com/share/1CQTunDE9C/?mibextid=wwXIfr',
+      },
+      {
+        id: 'gautam-education',
+        name: 'Gautam Education & Visa Services',
+        role: 'Social Media Creatives, Study Abroad Ads, Visa & Festive Posters',
+        logoUrl: getCloudinaryImageUrl(
+          getAsset('hemant-portfolio/gautam-education/img-4159'),
+          { width: 640 }
+        ),
+        facebookUrl: 'https://www.facebook.com/gautameducation',
       },
       {
         id: 'great-hall',

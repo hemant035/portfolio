@@ -1,13 +1,14 @@
 {
   "cloudName": "hichbfhn",
   "rootFolder": "hemant-portfolio",
-  "syncedAt": "2026-12-03T10:05:51.800Z",
+  "syncedAt": "2026-12-27T12:47:00.117Z",
   "counts": {
-    "total": 62,
+    "total": 87,
     "profile": 1,
     "caseStudy": 27,
     "printCollateral": 18,
     "freelancing": 15,
+    "gautamEducation": 25,
     "documents": 1,
     "other": 0
   },
@@ -932,6 +933,383 @@
         "displayName": "img-3571",
         "tags": [
           "freelancing"
+        ]
+      }
+    ],
+    "gautamEducation": [
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4146",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 215891,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375612/hemant-portfolio/gautam-education/img-4146.jpg",
+        "createdAt": "2026-12-27T12:46:52Z",
+        "displayName": "img-4146",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4147",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 196746,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375612/hemant-portfolio/gautam-education/img-4147.jpg",
+        "createdAt": "2026-12-27T12:46:52Z",
+        "displayName": "img-4147",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4148",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 217328,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375613/hemant-portfolio/gautam-education/img-4148.jpg",
+        "createdAt": "2026-12-27T12:46:53Z",
+        "displayName": "img-4148",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4149",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 179772,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375612/hemant-portfolio/gautam-education/img-4149.jpg",
+        "createdAt": "2026-12-27T12:46:52Z",
+        "displayName": "img-4149",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4150",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 129745,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375612/hemant-portfolio/gautam-education/img-4150.jpg",
+        "createdAt": "2026-12-27T12:46:52Z",
+        "displayName": "img-4150",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4151",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 215212,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375613/hemant-portfolio/gautam-education/img-4151.jpg",
+        "createdAt": "2026-12-27T12:46:53Z",
+        "displayName": "img-4151",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4152",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1132,
+        "height": 1132,
+        "bytes": 177086,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375613/hemant-portfolio/gautam-education/img-4152.jpg",
+        "createdAt": "2026-12-27T12:46:53Z",
+        "displayName": "img-4152",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4153",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 269535,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375613/hemant-portfolio/gautam-education/img-4153.jpg",
+        "createdAt": "2026-12-27T12:46:53Z",
+        "displayName": "img-4153",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4154",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 216983,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375613/hemant-portfolio/gautam-education/img-4154.jpg",
+        "createdAt": "2026-12-27T12:46:53Z",
+        "displayName": "img-4154",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4155",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 278363,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375614/hemant-portfolio/gautam-education/img-4155.jpg",
+        "createdAt": "2026-12-27T12:46:54Z",
+        "displayName": "img-4155",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4156",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 190490,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375614/hemant-portfolio/gautam-education/img-4156.jpg",
+        "createdAt": "2026-12-27T12:46:54Z",
+        "displayName": "img-4156",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4157",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 162836,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375614/hemant-portfolio/gautam-education/img-4157.jpg",
+        "createdAt": "2026-12-27T12:46:54Z",
+        "displayName": "img-4157",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4158",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 201202,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375614/hemant-portfolio/gautam-education/img-4158.jpg",
+        "createdAt": "2026-12-27T12:46:54Z",
+        "displayName": "img-4158",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4159",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 190143,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375614/hemant-portfolio/gautam-education/img-4159.jpg",
+        "createdAt": "2026-12-27T12:46:54Z",
+        "displayName": "img-4159",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4160",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 162247,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375615/hemant-portfolio/gautam-education/img-4160.jpg",
+        "createdAt": "2026-12-27T12:46:55Z",
+        "displayName": "img-4160",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4161",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 793,
+        "height": 960,
+        "bytes": 183619,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375615/hemant-portfolio/gautam-education/img-4161.jpg",
+        "createdAt": "2026-12-27T12:46:55Z",
+        "displayName": "img-4161",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4162",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 237175,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375615/hemant-portfolio/gautam-education/img-4162.jpg",
+        "createdAt": "2026-12-27T12:46:55Z",
+        "displayName": "img-4162",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4163",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 126462,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375615/hemant-portfolio/gautam-education/img-4163.jpg",
+        "createdAt": "2026-12-27T12:46:55Z",
+        "displayName": "img-4163",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4164",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 227861,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375615/hemant-portfolio/gautam-education/img-4164.jpg",
+        "createdAt": "2026-12-27T12:46:55Z",
+        "displayName": "img-4164",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4165",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1233,
+        "bytes": 210172,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375616/hemant-portfolio/gautam-education/img-4165.jpg",
+        "createdAt": "2026-12-27T12:46:56Z",
+        "displayName": "img-4165",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4166",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1233,
+        "bytes": 212012,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375616/hemant-portfolio/gautam-education/img-4166.jpg",
+        "createdAt": "2026-12-27T12:46:56Z",
+        "displayName": "img-4166",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4167",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 208519,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375616/hemant-portfolio/gautam-education/img-4167.jpg",
+        "createdAt": "2026-12-27T12:46:56Z",
+        "displayName": "img-4167",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4168",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 960,
+        "height": 960,
+        "bytes": 116613,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375616/hemant-portfolio/gautam-education/img-4168.jpg",
+        "createdAt": "2026-12-27T12:46:56Z",
+        "displayName": "img-4168",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4169",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 151558,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375616/hemant-portfolio/gautam-education/img-4169.jpg",
+        "createdAt": "2026-12-27T12:46:56Z",
+        "displayName": "img-4169",
+        "tags": [
+          "gautam-education"
+        ]
+      },
+      {
+        "publicId": "hemant-portfolio/gautam-education/img-4170",
+        "assetFolder": "hemant-portfolio/gautam-education",
+        "resourceType": "image",
+        "format": "jpg",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 126643,
+        "secureUrl": "https://res.cloudinary.com/hichbfhn/image/upload/v1798375617/hemant-portfolio/gautam-education/img-4170.jpg",
+        "createdAt": "2026-12-27T12:46:57Z",
+        "displayName": "img-4170",
+        "tags": [
+          "gautam-education"
         ]
       }
     ],
